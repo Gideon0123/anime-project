@@ -1,0 +1,86 @@
+
+:root {
+  --bg-image: url('../assets/me.JPG');
+  /* --bg-dim: 1; */
+  --text-color: #ffffff;
+  --btn-bg-color: #000000;
+  --btn-color: #ffffff;
+  --input-color: #000000;
+  --skeleton-bg-color: #e0e0e0;
+  /* --toast-color: rgba(249, 237, 237, 0.9); */
+}
+
+body.dark {
+  background-image: var(--bg-image);
+  /* --bg-dim: 0.8; */
+  /* --bg-color: #333333; */
+  --text-color: #000000;
+  --btn-bg-color: #ffffff;
+  --btn-color: #030303;
+  --input-color: #000000;
+  --skeleton-bg-color: #938c8c;
+  /* --toast-color: rgba(30, 30, 30, 0.9); */
+}
+
+/* html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+} */
+
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  /* position: static; */
+  width: 100%;
+  min-height: 100vh;
+  /* margin: 90px 0 80px 0; */
+  padding: 80px 0 0 0;
+  text-align: center;
+  background-image: var(--bg-image);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  filter: brightness(var(--bg-dim));
+  transition: filter 0.5s ease;
+}
+
+.toast-container {
+  top: 50px !important;
+}
+
+.my-toast {
+  background: rgba(255, 255, 255, 0.1) !important;
+  border-radius: 12px !important;
+  padding: 12px !important;
+  color: var(--btn-bg-color) !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.9) !important;
+  backdrop-filter: blur(6px) !important;
+  border: 2px solid #ccc;
+  text-align: center !important;
+  width: 350px !important;
+}
+
+.toast-body {
+  font-weight: bolder !important;
+  text-align: center !important;
+}
+
+@media (max-width: 400px) {
+  body {
+    /* margin: 70px 0 60px 0; */
+    padding: 145px 0 0 0;
+    /* padding-top: ; */
+  }
+
+  .my-toast {
+    max-width: 300px !important;
+  }
+  
+}

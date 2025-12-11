@@ -1,0 +1,13 @@
+.footer {
+    text-align: center;
+    padding: 20px;
+    background-color: var(--text-color);
+    color: var(--btn-bg-color);
+    font-size: 16px;
+}
+
+@media (max-width: 450px) {
+    .footer {
+        font-size: 14px !important;
+    }
+}

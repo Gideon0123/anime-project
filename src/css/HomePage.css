@@ -1,0 +1,174 @@
+.home-page {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    /* padding-top: 80px; */
+}
+.input {
+    padding: 10px;
+    margin: 10px;
+    width: 200px;
+    font-size: 16px;
+    border-radius: 20px;
+    /* border: 1px solid #ccc; */
+    color: rgb(23, 23, 23);
+}
+.input::placeholder {
+    color: var(--input-color);
+    opacity: 0.6;
+}
+.input:focus {
+    border-color: rgba(255, 255, 255, 0.6);
+    box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.2);
+}
+.input:focus {
+    outline: none;
+    border-color: var(--btn-bg-color);
+    box-shadow: 0 0 5px var(--text-color)
+}
+
+.selection-display p {
+    font-size: 18px;
+    font-weight: 700;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: var(--text-color);
+}
+.selection-display span {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    border: 2px solid rgba(255, 255, 255, 0.35);
+    padding: 10px;
+    border-radius: 12px;
+    color: var(--btn-bg-color);
+    font-weight: 600;
+}
+
+.controls-container p, .controls-container .amount-label p {
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--text-color);
+}
+
+.loading-container {
+    margin-top: 400px;
+}
+.search-button {
+    padding: 10px 20px;
+    margin: 10px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    border-radius: 20px;
+    background-color: var(--btn-bg-color);
+    color: var(--btn-color);
+    transition: 0.4s;
+}
+.search-button:hover {
+    color: var(--btn-bg-color);
+    background-color: var(--btn-color);
+    /* border: none; */
+}
+
+.type-select, .category-select, .amount-select {
+    padding: 10px;
+    margin: 10px 15px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    border: 2px solid rgba(255, 255, 255, 0.35);
+    outline: none;
+    transition: all 0.4s ease;
+}
+.type-select:focus, .category-select:focus, .amount-select:focus {
+    border-color: rgba(255, 255, 255, 0.6);
+    box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.2);
+}
+
+.selection-display, .controls-container {
+    margin: 20px 0;
+    text-align: center;
+}
+.amount-label {
+    margin-top: 10px;
+    font-weight: bold;
+}
+.generate-button {
+    padding: 10px 20px;
+    margin-top: 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 20px;
+    background-color: var(--btn-bg-color);
+    color: var(--btn-color);
+    transition: 0.4s;
+}
+.generate-button:hover {
+    color: var(--btn-bg-color);
+    background-color: var(--btn-color);
+}
+.images-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+.error-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 500px;
+    height: 150px;
+    backdrop-filter: blur(5px);
+    border: 2px solid #eae8e8;
+    border-radius: 20px;
+    font-size: 30px;
+    font-weight: 700;
+    margin: 30px 0px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.8);
+}
+.error-box .error-text {
+    display: flex;
+    align-self: center;
+    text-align: center;
+    color: var(--text-color);
+    font-size: 30px;
+}
+
+@media (max-width: 450px) {
+    .anime-card {
+        height: auto;
+        width: 90%;
+    }
+
+    .anime-card-container .anime-card .img-container {
+        height: 250px;
+    }
+
+    .img-container img {
+        height: 250px;
+    }
+    .generate-button {
+        padding: 8px 16px;
+        font-size: 14px;
+    }
+    .loading-container {
+        padding: 10px;
+        margin: 0px;
+        margin-top: 200px;
+        padding: 0px;
+        min-width: 100%;
+    }
+    .error-box {
+        width: 250px !important;
+        font-size: 20px !important;
+        margin: 20px 0px;
+    }
+    .error-box .error-text {
+        font-size: 20px !important;
+    }
+}
